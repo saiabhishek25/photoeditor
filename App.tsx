@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import { Camera } from './components/Camera';
 import { CardPreview } from './components/CardPreview';
 import { Editor } from './components/Editor';
@@ -38,6 +39,7 @@ function App() {
 
   return (
     <div className="min-h-screen text-slate-800 selection:bg-blue-200 font-sans">
+      <Analytics />
       
       {/* Navbar (Glass Island) - Professional Glossy Look */}
       <div className="px-4 sm:px-6 lg:px-8 pt-6 pb-2 no-print">
