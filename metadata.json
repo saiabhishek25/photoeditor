@@ -1,0 +1,7 @@
+{
+  "name": "Sudheer(Arathi Digitals)",
+  "description": "Professional ID card generation tool for photographers. Features camera capture, AI quality analysis, and instant card rendering.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
